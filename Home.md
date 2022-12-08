@@ -1,4 +1,4 @@
-# These are two screenshots for different search results! 
+# Movie App using React js!!
 
 ![image](https://user-images.githubusercontent.com/119284188/206454864-54ba7a87-77e4-415e-99c8-6cebe00d70a8.png)
 
